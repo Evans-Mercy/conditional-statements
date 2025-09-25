@@ -12,6 +12,7 @@ public class Main {
         //If the condition is true, the block inside the {} after if executes.
         //If the condition is false, the block after else executes.
 
+
         //noinspection ConstantValue
         if (raining){
             System.out.println("It's raining");
@@ -28,7 +29,7 @@ public class Main {
     }
 }
 
-/*  KEY POINTS
+/*  KEY POINTS FOR CONDITIONAL STATEMENTS
  IF / ELSE
    - 'if' statements check a condition (true/false)
    - 'else' defines what happens if the condition is false.
